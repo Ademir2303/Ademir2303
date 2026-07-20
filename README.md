@@ -38,6 +38,7 @@ Aqui estão as tecnologias que utilizo nos meus projetos e estudos, organizadas 
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
 <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
 <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
+<img src="https://img.shields.io/badge/Flutter-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Flutter"/>
 
 **🖌 Design**
 <br>
