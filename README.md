@@ -2,7 +2,7 @@
 
 ### 👨‍💻 Sobre mim
 
-Olá, meu nome é Ademir Arruda, tenho 19 anos e utilizo este local como demonstrativa do meu avanço na área da tecnologia. Faço **Análise e Desenvolvimento de Sistemas (ADS)**.
+Olá, meu nome é Ademir Arruda, tenho 20 anos e utilizo este local como demonstrativa do meu avanço na área da tecnologia. Formado **Análise e Desenvolvimento de Sistemas (ADS)**.
 
 Aqui você encontra meus projetos, estudos e experimentos que refletem meu crescimento constante de forma acadêmica e profissional.
 
